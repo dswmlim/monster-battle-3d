@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Monster Battle 3D</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="scene"></canvas>
+
+      <!-- Start screen -->
+      <div id="start-screen" class="overlay">
+        <h1>MONSTER BATTLE 3D</h1>
+        <p>Turn-based 1v1. Pick your fighter.</p>
+        <div id="picker" class="picker"></div>
+        <button id="start-btn" class="primary" disabled>Start Battle</button>
+        <p class="hint">Tip: press <kbd>R</kbd> anytime to restart.</p>
+      </div>
+
+      <!-- In-battle HUD -->
+      <div id="hud" class="hud hidden">
+        <div class="bars">
+          <div class="bar-card" id="player-card"></div>
+          <div class="bar-card" id="enemy-card"></div>
+        </div>
+        <div id="menu" class="menu"></div>
+        <div id="log" class="log"></div>
+      </div>
+
+      <!-- End screen -->
+      <div id="end-screen" class="overlay hidden">
+        <h1 id="end-title">Victory!</h1>
+        <button id="restart-btn" class="primary">Play Again</button>
+      </div>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

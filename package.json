@@ -1,0 +1,19 @@
+{
+  "name": "monster-battle-3d",
+  "version": "1.0.0",
+  "description": "A minimal, fully-playable 3D turn-based monster battle game (Three.js + Vite).",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview --port 4173",
+    "record:gif": "node scripts/record-gif.mjs"
+  },
+  "dependencies": {
+    "three": "^0.160.0"
+  },
+  "devDependencies": {
+    "vite": "^5.0.0",
+    "playwright": "^1.40.0"
+  }
+}
